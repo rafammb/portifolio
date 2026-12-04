@@ -110,14 +110,14 @@ const DADOS = {
       techsUsadas: ["React Native", "Gluestack UI", "Python", "AWS"],
     },
     {
-      id: "mobile-leads-v2", semestre: 6, emDesenvolvimento: true, nome: "Mobile Leads V2",
-      resumo: "O gerenciador de leads reescrito em Kotlin.",
-      descricao: "Continuação do gerenciador de leads, reescrita do zero em Kotlin: back-end com Kotlin e Spring Boot, e front-end com Kotlin Multiplatform, que compartilha código entre Android, Web e iOS. A interface quase não mudou, e o banco continuou PostgreSQL.",
-      techs: ["Kotlin", "Kotlin Multiplatform", "Spring Boot", "PostgreSQL"],
-      repo: "https://github.com/rafammb",
-      prints: ["img/mob1.png", "img/mob2.png", "img/mob3.png", "img/mob4.png", "img/mob5.png", "img/mob6.png"],
-      participacao: "[O que VOCÊ fez neste projeto.]",
-      techsUsadas: ["[tecnologia]"],
+      id: "leads-multiplataforma", semestre: 6, nome: "Leads Multiplataforma",
+      resumo: "Projeto Interdisciplinar - 6º Semestre",
+      descricao: "Continuidade do gerenciador de leads imobiliários do Projeto Interdisciplinar, agora com front-end e back-end inteiramente em Kotlin. O front-end usa Kotlin Multiplatform com Compose Multiplatform para compartilhar a mesma interface entre Android, Desktop e Web (Wasm), consumindo a API com Ktor Client e organizando o estado com ViewModel e navegação compartilhada. O back-end foi reconstruído em Kotlin com Spring Boot, PostgreSQL, Flyway e Spring Security, com autenticação JWT e login via Google, além de integração MQTT para receber métricas de sensores IoT instalados nos imóveis. O domínio cobre imobiliárias, filiais, equipes, corretores, leads, imóveis e atividades, com testes automatizados e cobertura mínima de 90%. Fiquei responsável pelas entidades Team e Active no back-end — CRUD, DTOs, mappers, etc. — e pela implementação do front-end multiplataforma, incluindo a lógica de criação e edição de leads, além da filtragem de leads por favoritos, arquivados, e a criação e edição de imóveis.",
+      techs: ["Kotlin", "Kotlin Multiplatform", "Compose Multiplatform", "Spring Boot", "PostgreSQL", "Koin"],
+      repo: "https://github.com/RudeBoyOne/frontend-leads",
+      prints: ["img/leads1.png", "img/leads2.png", "img/leads3.png"],
+      participacao: "Desenvolvimento de aplicação multiplataforma com Kotlin Multiplatform e Compose Multiplatform (Android, Desktop e Web/Wasm); Consumo de API com Ktor Client e injeção de dependências com Koin; Back-end em Kotlin com Spring Boot, Spring Security, JWT e OAuth2 Google; Implementação completa das regras de negócio das entidades Team e Active no back-end — CRUD, DTOs, mappers, etc. — e pela implementação do front-end multiplataforma, incluindo a lógica de criação e edição de leads, além da filtragem de leads por favoritos, arquivados, e a criação e edição de imóveis.",
+      techsUsadas: ["Kotlin Multiplatform", "Compose Multiplatform", "Kotlin", "Spring Boot"],
     }
   ]
 };
