@@ -69,7 +69,6 @@ Desenvolvimento de Software Multiplataforma (DSM)
 ## 📫 Contato
 
 * **GitHub:** [@rafammb](https://github.com/rafammb)
-* **LinkedIn:** Adicione aqui o link do seu perfil.
 
 ---
 
